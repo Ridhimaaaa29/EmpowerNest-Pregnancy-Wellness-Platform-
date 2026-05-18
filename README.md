@@ -287,6 +287,6 @@ Built with:
 **Status:** 🚀 Phase 1 - Backend Integration in Progress
 
 ## Support  
-For queries or feedback, please create an issue in the GitHub repository or contact the development team.  
+For queries or feedback, please create an issue in the GitHub repository.  
 
 
