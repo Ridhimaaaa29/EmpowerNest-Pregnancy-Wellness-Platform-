@@ -176,26 +176,7 @@ All project documentation is organized in the `/docs` folder:
 
 ---
 
-## 🗂️ Environment Variables
 
-### **Frontend (.env.local)**
-```
-VITE_API_URL=http://localhost:5000
-```
-
-### **Backend (.env) - [To be added by Aditya]**
-```
-DB_HOST=localhost
-DB_USER=root
-DB_PASSWORD=your_password
-DB_NAME=empowerNest
-PORT=5000
-JWT_SECRET=your_secret_key
-```
-
-See [.env.example](./.env.example) for complete template.
-
----
 
 ## 🔄 Git Workflow
 
@@ -283,8 +264,7 @@ Built with:
 
 ---
 
-**Last Updated:** January 2025  
-**Status:** 🚀 Phase 1 - Backend Integration in Progress
+
 
 ## Support  
 For queries or feedback, please create an issue in the GitHub repository.  
